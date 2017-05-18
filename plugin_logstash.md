@@ -6,8 +6,8 @@
 
 ### 配置说明
 
-- [conf/plugin/logstashPlugin.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/plugin/logstashPlugin.properties)
-  - 支持JMX的自定义属性监控，如何配置可参考[conf/plugin/tomcatPlugin.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/plugin/tomcatPlugin.properties)。注意：自定义的监控属性，要配置`basePropertiesKey`
+- [conf/plugin/logstashPlugin.properties](https://github.com/DevopsJK/SuitAgent/blob/master/src/main/resources_ext/conf/plugin/logstashPlugin.properties)
+  - 支持JMX的自定义属性监控，如何配置可参考[conf/plugin/tomcatPlugin.properties](https://github.com/DevopsJK/SuitAgent/blob/master/src/main/resources_ext/conf/plugin/tomcatPlugin.properties)。注意：自定义的监控属性，要配置`basePropertiesKey`
   - step：采集周期，单位秒。【不支持动态配置生效】
   - `basePropertiesKey`：自定义监控配置的扫描key前缀。【支持动态配置生效】
   - jmxServerName：监听的JMX服务名，不用修改，保持默认就好
@@ -18,5 +18,5 @@
 
 ### 监控采集说明
 
-- 参见[JMX监控](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/jmx#jmx监控的属性由以下三部分组成)
+- 参见[JMX监控](https://github.com/DevopsJK/SuitAgent/wiki/jmx#jmx监控的属性由以下三部分组成)
 

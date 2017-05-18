@@ -18,5 +18,5 @@
 
 ### 监控采集说明
 
-- 参见[JMX监控](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/jmx#jmx监控的属性由以下三部分组成)
+- 参见[JMX监控](https://github.com/DevopsJK/SuitAgent/wiki/jmx#jmx监控的属性由以下三部分组成)
 

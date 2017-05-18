@@ -2,7 +2,7 @@
 
 ### 运行说明
 
-需要配置[conf/authorization.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/plugin/oraclePlugin.properties)配置中的Oracle连接信息，然后会根据配置的连接信息，以及插件的启动类型，进行监控。
+需要配置[conf/authorization.properties](https://github.com/DevopsJK/SuitAgent/blob/master/src/main/resources_ext/conf/plugin/oraclePlugin.properties)配置中的Oracle连接信息，然后会根据配置的连接信息，以及插件的启动类型，进行监控。
 
 **注意：**因采集需要，请注意分配给插件的连接账号的权限。
 
@@ -19,7 +19,7 @@
 
 
 - `conf/authorization.properties`
-  - 连接Oracle服务配置信息的配置文件【支持动态配置生效，详情请见[SuitAgent 动态配置](https://github.com/cqyijifu/OpenFalcon-SuitAgent/wiki/dynamicConfig)】
+  - 连接Oracle服务配置信息的配置文件【支持动态配置生效，详情请见[SuitAgent 动态配置](https://github.com/DevopsJK/SuitAgent/wiki/dynamicConfig)】
 - `conf/plugin/oraclePluginMetricsConf.properties`
   - 自定义的监控sql查询语句。【支持动态配置生效】
 
@@ -43,4 +43,4 @@
   - ts.used
   - ts.used.percent
   - ts.used.real.percent
-- 配置文件[oraclePluginMetricsConf.properties](https://github.com/cqyijifu/OpenFalcon-SuitAgent/blob/master/src/main/resources_ext/conf/plugin/oraclePluginMetricsConf.properties)所配置的自定义的sql监控
+- 配置文件[oraclePluginMetricsConf.properties](https://github.com/DevopsJK/SuitAgent/blob/master/src/main/resources_ext/conf/plugin/oraclePluginMetricsConf.properties)所配置的自定义的sql监控
