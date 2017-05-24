@@ -9,6 +9,14 @@
   - 优化SuitAgent stop命令对Web服务的关闭处理 
 
 ---
+
+2017年05月22日
+
+- 版本：13.4
+  - 若falcon-agent配置文件配置项`"hostname"`为`""`，则自动将配置替换为与`SuitAgent`相同的`Endpoint`配置
+  - 替换`host name`中有`.`符号的替换为`-` 否则`grafana`视图展示会无法渲染数据视图
+
+---
 2017-05-18
 
 - 版本：13.1
