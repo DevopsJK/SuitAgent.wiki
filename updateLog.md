@@ -2,6 +2,13 @@
 
 ---
 
+2017年05月26日
+
+- 13.9
+  - 添加运行时指定参数功能，使用方法[点我](https://github.com/DevopsJK/SuitAgent/wiki/config)
+
+---
+
 2017年05月25日
 
 - 版本：13.7
