@@ -14,7 +14,7 @@
 
 ## 运行时指定参数
 
-> `13.8版本`以后的版本支持的功能。注意：若不是用最新的代码编译构建的，通过升级方式升级的版本，需要替换启动脚本，在[该网址](https://github.com/DevopsJK/SuitAgent/tree/master/src/main/resources_ext/bin)下选择对应版本的脚本，将`bin/agent.sh`脚本替换掉。
+> `14.0版本`以后的版本支持的功能。
 
 使用方法：
 
@@ -35,3 +35,5 @@
 - `agent.web.port` ： mock web服务的http监听端口。默认4519
 - `agent.jmx.localConnectSupport` ： JMX连接是否支持本地连接,默认不开启:false
 - `agent.update.pack.url` : Agent升级包的指定下载url
+
+采集配置：采集时的运行时配置由各个插件提供，请移步各个插件的说明。
