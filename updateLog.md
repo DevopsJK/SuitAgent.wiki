@@ -6,6 +6,7 @@
 
 - 14.1:
   - 代码优化，未配置`{host.ip}`或`{host.name}`时，不获取相应的主机信息
+  - StandaloneJarPlugin插件支持运行时参数
 
 ---
 
