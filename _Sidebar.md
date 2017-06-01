@@ -14,6 +14,7 @@
   - [JMX监控](https://github.com/DevopsJK/SuitAgent/wiki/jmx)
   - [监控发现功能说明](https://github.com/DevopsJK/SuitAgent/wiki/autoFinder)
 - 目前支持的监控服务
+  - [RabbitMQ](https://github.com/DevopsJK/SuitAgent/wiki/plugin_rabbitmq)
   - [Docker（包括Docker内的应用存活情况监控）](https://github.com/DevopsJK/SuitAgent/wiki/plugin_docker)
   - [ElasticSearch](https://github.com/DevopsJK/SuitAgent/wiki/plugin_elasticSearch)
   - [Http](https://github.com/DevopsJK/SuitAgent/wiki/plugin_http)

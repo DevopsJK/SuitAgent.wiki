@@ -2,11 +2,11 @@
 
 ### 运行说明
 
-只要配置了`yijiNTPPlugin.properties`中的探测地址配置，就会启动监控。
+只要配置了`NTPPlugin.properties`中的探测地址配置，就会启动监控。
 
 ### 配置说明
 
-- 配置文件位置：[conf/plugin/yijiNTPPlugin.properties](https://github.com/DevopsJK/SuitAgent/blob/master/src/main/resources_ext/conf/plugin/yijiNTPPlugin.properties)
+- 配置文件位置：[conf/plugin/NTPPlugin.properties](https://github.com/DevopsJK/SuitAgent/blob/master/src/main/resources_ext/conf/plugin/NTPPlugin.properties)
 
 - 配置项
 

@@ -2,6 +2,13 @@
 
 ---
 
+2017年06月01日
+
+- 版本：14.3
+  - 添加RabbitMQ插件，详情见[RabbitMQ](https://github.com/DevopsJK/SuitAgent/wiki/plugin_rabbitmq)
+
+---
+
 2017年05月31日
 
 - 版本：14.2
