@@ -35,9 +35,9 @@
 - 执行SQL ： `SHOW /*!50001 GLOBAL */ STATUS` ，采集所有结果为数字的指标
 - 执行SQL：`SHOW /*!50001 GLOBAL */ VARIABLES`，采集所有结果为数字的指标
 - slave指标：
-  - `Slave_IO_Running`
-  - `Slave_SQL_Running`
-  - `Seconds_Behind_Master`
-  - `Connect_Retry`
+  - `Slave_IO_Running`：Connecting 或 No的状态上报0，否则上报1
+  - `Slave_SQL_Running`：Yes的状态上报1，否则上报0
+  - `Seconds_Behind_Master`：获取不到值就上报0，否则上报采集到的值
+  - `Connect_Retry`：直接上报采集的值`
 - 自定义的配指标：配置文件 [oraclePluginMetricsConf.properties](https://github.com/DevopsJK/SuitAgent/blob/master/src/main/resources_ext/conf/plugin/mysqlPluginMetricsConf.properties)中配置的监控SQL指标
 
