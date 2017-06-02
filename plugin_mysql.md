@@ -28,6 +28,16 @@
     #
     ```
 
-    ​
 
+
+### 监控采集指标
+
+- 执行SQL ： `SHOW /*!50001 GLOBAL */ STATUS` ，采集所有结果为数字的指标
+- 执行SQL：`SHOW /*!50001 GLOBAL */ VARIABLES`，采集所有结果为数字的指标
+- slave指标：
+  - `Slave_IO_Running`
+  - `Slave_SQL_Running`
+  - `Seconds_Behind_Master`
+  - `Connect_Retry`
+- 自定义的配指标：配置文件 [oraclePluginMetricsConf.properties](https://github.com/DevopsJK/SuitAgent/blob/master/src/main/resources_ext/conf/plugin/mysqlPluginMetricsConf.properties)中配置的监控SQL指标
 
