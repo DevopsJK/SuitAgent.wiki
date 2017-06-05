@@ -19,8 +19,8 @@
     - `FORCE`：强制启动。若服务不存在，则直接上报该服务不可用。
     - `AUTO`：自动发现启动。若服务存在则自动启动插件，若不存在，则不启动插件。
 - 运行时支持的参数配置（使用方法[点我](https://github.com/DevopsJK/SuitAgent/wiki/config)）
-  - -DjmxServerDir
-  - -DjmxServerName
+  - `-Dplugin.jar.jmxServerDir`
+  - `-Dplugin.jar.jmxServerName`
 
 ### 监控采集说明
 
