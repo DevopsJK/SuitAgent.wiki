@@ -13,5 +13,6 @@
 ### 监控采集说明
 
 - `availability`：可用性
-- 上报`db.serverStatus()`结果中，一切为数值的状态。
+- 上报`db.serverStatus()`结果中，一切为数值的状态。（近400项监控指标）
+
 
