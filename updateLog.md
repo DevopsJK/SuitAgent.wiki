@@ -4,7 +4,7 @@
 
 2017年06月15日
 
-- 版本：14.9
+- 版本：15.1
   - 新增：MySQL指标添加以下指标的相对值的采集
     - Slow_queries 对应：Slow_queries_Relative
     - Com_delete 对应：Com_delete_Relative
@@ -14,6 +14,8 @@
     - Com_rollback 对应：Com_rollback_Relative
     - Threads_connected 对应：Threads_connected_Relative
     - Created_tmp_tables 对应：Created_tmp_tables_Relative
+    - Innodb_row_lock_waits 对应Innodb_row_lock_waits_Relative
+    - Table_locks_waited 对应Table_locks_waited__Relative
 
 ---
 
