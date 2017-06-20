@@ -2,6 +2,13 @@
 
 ---
 
+2017年06月19日
+
+- 版本：15.2
+  - 添加Redis监控采集插件，详见：[Redis](https://github.com/DevopsJK/SuitAgent/wiki/plugin_redis)
+
+---
+
 2017年06月15日
 
 - 版本：15.1
