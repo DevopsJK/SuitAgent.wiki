@@ -88,6 +88,7 @@ step = 30
 | pubsub_patterns_relative            | 目前被订阅的模式数量的相对值                           |
 | latest_fork_usec                    | 最近一次fork()操作耗费的时间(毫秒)                    |
 | role                                | 在主从复制中，充当的角色。1:master                    |
+| role_relative                       | 角色相对值，正常为0，非0代表有主从角色的转换                  |
 | connected_slaves                    | 连接的从库数量                                  |
 | master_link_status                  | 复制连接当前的状态 1:正常 0：断开(如果当前服务器是从服务器)        |
 | master_last_io_seconds_ago          | 距离最近一次与主服务器进行通信已经过去了多少秒(如果当前服务器是从服务器)    |
