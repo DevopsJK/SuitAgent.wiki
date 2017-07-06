@@ -20,3 +20,30 @@
 
 - 参见[JMX监控](https://github.com/DevopsJK/SuitAgent/wiki/jmx#jmx监控的属性由以下三部分组成)
 
+- | 指标                                       | 含义                                       | 说明                  |
+  | ---------------------------------------- | ---------------------------------------- | ------------------- |
+  | BrokerState.Value                        | Broker数量                                 |                     |
+  | Message_Rate_{FifteenMinuteRate \| FiveMinuteRate \| OneMinuteRate \| AvgRate} | 消息个数速率-{15分钟 \| 5分钟 \| 1分钟 \| 平均}        |                     |
+  | Byte_In_Rate_{FifteenMinuteRate \| FiveMinuteRate \| OneMinuteRate \| AvgRate} | 消息流入大小（字节）速率-{15分钟 \| 5分钟 \| 1分钟 \| 平均}  |                     |
+  | Request_Rate_{Produce \|Consumer \| Follower} _ {FifteenMinuteRate \| FiveMinuteRate \| OneMinuteRate \| AvgRate} | 请求速率{Produce \|Consumer \| Follower} - {15分钟 \| 5分钟 \| 1分钟 \| 平均} |                     |
+  | Byte_Out_Rate_{FifteenMinuteRate \| FiveMinuteRate \| OneMinuteRate \| AvgRate} | 消息流出大小（字节）速率-{15分钟 \| 5分钟 \| 1分钟 \| 平均}  |                     |
+  | UnderReplicatedPartitions                | 正在做复制的partition的数量                       | 正常值为0               |
+  | ActiveControllerCount                    | 当前的broker是否为controller                   | 集群中只有一个broker的这个值为1 |
+  |                                          |                                          |                     |
+  |                                          |                                          |                     |
+  |                                          |                                          |                     |
+  |                                          |                                          |                     |
+  |                                          |                                          |                     |
+  |                                          |                                          |                     |
+  |                                          |                                          |                     |
+  |                                          |                                          |                     |
+  |                                          |                                          |                     |
+  |                                          |                                          |                     |
+  |                                          |                                          |                     |
+  |                                          |                                          |                     |
+  |                                          |                                          |                     |
+  |                                          |                                          |                     |
+  |                                          |                                          |                     |
+
+  ​
+

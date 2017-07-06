@@ -2,6 +2,13 @@
 
 ---
 
+2017年07月06日
+
+- 15.7
+  - Kafka监控指标的完善，详情见：[kafka](https://github.com/DevopsJK/SuitAgent/wiki/plugin_kafka)
+
+---
+
 2017年07月03日
 
 - 15.6
