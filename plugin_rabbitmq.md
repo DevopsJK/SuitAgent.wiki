@@ -10,7 +10,7 @@
 
 ### 配置说明
 
-该插件有三个关联的配置文件：
+该插件有二个关联的配置文件：
 
 - `conf/plugin/rabbitMQPlugin.properties`
   - step：采集周期，单位秒。【不支持动态配置生效】
