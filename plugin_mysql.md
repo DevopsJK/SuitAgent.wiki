@@ -43,6 +43,9 @@
     Com_update_Relative
     Com_insert_Relative
     Com_commit_Relative
+    Com_select
+    Bytes_received
+    Bytes_sent
     Com_rollback_Relative
     Threads_connected_Relative
     Created_tmp_tables_Relative
