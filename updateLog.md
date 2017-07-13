@@ -2,6 +2,13 @@
 
 ---
 
+2017年07月13日：
+
+- 15.9
+  - 支持自定义脚本采集，详见：[kafka](https://github.com/DevopsJK/SuitAgent/wiki/plugin_script)
+
+---
+
 2017年07月06日
 
 - 15.7
