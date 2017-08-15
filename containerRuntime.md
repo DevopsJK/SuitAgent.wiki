@@ -2,14 +2,17 @@
 
 ### 功能描述
 
-SuitAgent支持以Docker Container的方式运行（version >= 16.6）。并且能正常采集宿主机的一切硬件资源监控，所有Docker容器的资源指标监控（见[Docker插件](https://github.com/DevopsJK/SuitAgent/wiki/plugin_docker)），以及自动探测发现和监控运行在其他容器内的应用指标（目前仅支持Java应用）。
+SuitAgent支持以Docker Container的方式运行（version >= 16.6）。有如下特性：
+
+- 能正常采集宿主机的一切硬件资源监控
+- 所有Docker容器的资源指标监控（见[Docker插件](https://github.com/DevopsJK/SuitAgent/wiki/plugin_docker)）
+- 自动探测发现和监控运行在其他容器内的应用指标（目前仅支持Java jmx应用）。
 
 
 
 ## 使用方法：
 
 - 镜像构建以及运行直接[移步这里](https://github.com/DevopsJK/SuitAgent/tree/master/Docker)
-
 
 
 ## 注意事项：
