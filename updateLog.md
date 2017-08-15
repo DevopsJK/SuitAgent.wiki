@@ -6,7 +6,8 @@
 
 - 16.6
   - 支持SuitAgent以Docker 容器的方式运行，并保证宿主机的硬件资源监控以及Java应用（运行在容器内的Java应用）的自动监控探测功能。也就是说，虽然SuitAgent运行在Docker的容器内，但是依然可以正确监控宿主机的硬件资源以及其他容器内运行的Java应用的自动监控并上报指标。[详情请见](https://github.com/DevopsJK/SuitAgent/wiki/containerRuntime)
-  - 支持自动探测并监控jsvc方式启动的Java应用。
+  - 支持自动探测并监控`jsvc`方式启动的Java应用。
+  - 支持自动探测监控正在运行的 java -jar形式启动的Java应用（如SpringBoot）
 
 ---
 
