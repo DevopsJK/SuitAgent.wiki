@@ -15,6 +15,7 @@
   - [JMX监控](https://github.com/DevopsJK/SuitAgent/wiki/jmx)
   - [监控发现功能说明](https://github.com/DevopsJK/SuitAgent/wiki/autoFinder)
 - 目前支持的监控服务
+  - [Hadoop]()(https://github.com/DevopsJK/SuitAgent/wiki/plugin_hadoop)
   - [自定义脚本采集](https://github.com/DevopsJK/SuitAgent/wiki/plugin_script)
   - [Redis](https://github.com/DevopsJK/SuitAgent/wiki/plugin_redis)
   - [RabbitMQ](https://github.com/DevopsJK/SuitAgent/wiki/plugin_rabbitmq)

@@ -2,6 +2,13 @@
 
 ---
 
+2017年08月17日
+
+- 16.7
+  - 添加[Hadoop监控插件](https://github.com/DevopsJK/SuitAgent/wiki/plugin_hadoop)
+
+---
+
 2017年08月14日
 
 - 16.6
