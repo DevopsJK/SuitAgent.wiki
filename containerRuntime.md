@@ -18,7 +18,7 @@ SuitAgent支持以Docker Container的方式运行（version >= 16.6）。有如�
 ## 相关功能参数设置
 
 - 缓存有效时间设置：
-	- 参数名称：DOCKET_CACHE_TIME
+	- 参数名称：CACHE_VALID_TIME
 	- 设置方法：系统环境变量或系统运行参数，优先级：系统变量 > 系统环境变量
 	- 默认值：360秒（6分钟）
 

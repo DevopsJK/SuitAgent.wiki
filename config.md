@@ -35,5 +35,6 @@
 - `agent.web.port` ： mock web服务的http监听端口。默认4519
 - `agent.jmx.localConnectSupport` ： JMX连接是否支持本地连接,默认不开启:false
 - `agent.update.pack.url` : Agent升级包的指定下载url
+- `CACHE_VALID_TIME` : 缓存有效时间，默认360，既6分钟
 
 采集配置：采集时的运行时配置由各个插件提供，请移步各个插件的说明。
