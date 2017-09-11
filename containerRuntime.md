@@ -15,6 +15,13 @@ SuitAgent支持以Docker Container的方式运行（version >= 16.6）。有如�
 - 镜像构建以及运行直接[移步这里](https://github.com/DevopsJK/SuitAgent/tree/master/Docker)
 
 
+## 相关功能参数设置
+
+- 缓存有效时间设置：
+	- 参数名称：DOCKET_CACHE_TIME
+	- 设置方法：系统环境变量或系统运行参数，优先级：系统变量 > 系统环境变量
+	- 默认值：360秒（6分钟）
+
 ## 注意事项：
 
 对于容器内运行的Java应用，为能准确区分和上报应用的名称，所以对运行应用的容器（如业务Java应用）有要求，就是必须通过`docker run`命令的`-e`参数指定运行的应用名，例如 `docker run -e "appName=myApp"`。否则的话，SuitAgent是不会采集它的指标数据，因为无法确定和区分目标应用的应用名。
