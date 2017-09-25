@@ -59,5 +59,5 @@
   - `Seconds_Behind_Master`：获取不到值就上报0，否则上报采集到的值
   - `Connect_Retry`：直接上报采集的值`
 
-- 自定义的配指标：配置文件 [oraclePluginMetricsConf.properties](https://github.com/DevopsJK/SuitAgent/blob/master/src/main/resources_ext/conf/plugin/mysqlPluginMetricsConf.properties)中配置的监控SQL指标
+- 自定义的配指标：配置文件 [mysqlPluginMetricsConf.properties](https://github.com/DevopsJK/SuitAgent/blob/master/src/main/resources_ext/conf/plugin/mysqlPluginMetricsConf.properties)中配置的监控SQL指标
 
