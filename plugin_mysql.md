@@ -43,9 +43,9 @@
     Com_update_Relative
     Com_insert_Relative
     Com_commit_Relative
-    Com_select
-    Bytes_received
-    Bytes_sent
+    Com_select_Relative
+    Bytes_received_Relative
+    Bytes_sent_Relative
     Com_rollback_Relative
     Threads_connected_Relative
     Created_tmp_tables_Relative
@@ -53,7 +53,26 @@
     Innodb_row_lock_waits_Relative
     ```
 
+- 速率指标
+
+  - ```
+    Slow_queries_Counter
+    Com_delete_Counter
+    Com_update_Counter
+    Com_insert_Counter
+    Com_commit_Counter
+    Com_select_Counter
+    Bytes_received_Counter
+    Bytes_sent_Counter
+    Com_rollback_Counter
+    Threads_connected_Counter
+    Created_tmp_tables_Counter
+    Table_locks_waited_Counter
+    Innodb_row_lock_waits_Counter
+    ```
+
 - slave指标：
+
   - `Slave_IO_Running`：Connecting 或 No的状态上报0，否则上报1
   - `Slave_SQL_Running`：Yes的状态上报1，否则上报0
   - `Seconds_Behind_Master`：获取不到值就上报0，否则上报采集到的值
