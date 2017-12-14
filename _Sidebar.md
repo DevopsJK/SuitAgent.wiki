@@ -35,4 +35,6 @@
   - [Mongodb](https://github.com/DevopsJK/SuitAgent/wiki/plugin_mongodb)
   - [CpuLoadAvgByCpuCoreNum](https://github.com/DevopsJK/SuitAgent/wiki/plugin_loadAvg)
   - [kafka](https://github.com/DevopsJK/SuitAgent/wiki/plugin_kafka)
+  - [uptime](https://github.com/DevopsJK/SuitAgent/wiki/plugin_uptime)
+
 
