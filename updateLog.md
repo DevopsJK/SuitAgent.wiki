@@ -2,6 +2,13 @@
 
 ---
 
+2017年12月27日
+
+- 19.1
+  - 功能新增：ES监控添加自定义聚合指标配置。详见配置说明（conf/plugin/elasticSearchMetricsConf.yml）
+
+---
+
 2017年12月25日
 
 - 18.9
