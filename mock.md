@@ -41,7 +41,7 @@
 
 参数说明
 
-- `serviceType` : 对应于监控值`tag`中的`service.type`属性	
+- `serviceType` : 对应于监控值`tag`中的`service.type`属性（精确匹配方式）
 
-- `service` : 对应于监控值`tag`中的`service`或`agentSignName`属性
+- `service` : 对应于监控值`tag`中的`service`或`agentSignName`属性（模糊匹配方式）
 
