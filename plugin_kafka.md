@@ -22,16 +22,15 @@
 
   - - 若应用有使用**kafka**，则会包括以下监控指标
 
-      | 消费者                  | 说明                                     |
-      | ----------------------- | ---------------------------------------- |
-      | `records-lag-max`       | *时间窗口中任何分区的记录数量的最大延迟* |
-      | `records-consumed-rate` | 每秒消费数率                             |
-      | **生产者**              | **说明**                                 |
-      | `record-send-rate`      | *每秒发送速率*                           |
-      | `record-size-max`       | *最大消息大小*                           |
-      | `requests-in-flight`    | *等待回复的请求数量*                     |
-      | 消费者                  | 说明                                     |
-
+      | 消费者                       | 说明                                     |
+      | ---------------------------- | :--------------------------------------- |
+      | `kafka-record-consumed-rate` | *每秒消费数率*                           |
+      | `kafka-record-lag-max`       | *时间窗口中任何分区的记录数量的最大延迟* |
+      |                              |                                          |
+      | **生产者**                   | **说明**                                 |
+      | `kafka-record-send-rate`     | *每秒发送速率*                           |
+      | `kafka-record-size-max`      | *最大消息大小*                           |
+      | ` kafka-requests-in-flight`  | *等待回复的请求数量*                     |
 
 - 参见[JMX监控](https://github.com/DevopsJK/SuitAgent/wiki/jmx#jmx监控的属性由以下三部分组成)
 
