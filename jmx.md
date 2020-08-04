@@ -36,7 +36,7 @@
 
 
 
-### JMX监控的属性，由以下三部分组成
+### JMX监控的属性，由以下四部分组成
 
 - SuitAgent内置的JMX监控属性（每个监控的Java应用都会有的监控属性）
    - GC信息：metrics为`GC-`开头的监控指标属性
@@ -56,10 +56,24 @@
      - `MetaspaceMemoryUsedRatio`：元空间内存使用率。当未设置max时，它的上报值为`-1`。
      - `MetaspaceMemoryMax`：元空间内存的最大值。当未设置max时，将不会上报此值。
      - `MetaspaceMemoryFree`：元空间内存的剩余空间。当未设置max时，将不会上报此值。
+
 - JMX 公共的监控属性自定义配置（每个监控的Java应用都会有的监控属性）
    - 定义于`conf/jmx/common.properties`文件，[详情](https://github.com/DevopsJK/SuitAgent/blob/master/src/main/resources_ext/conf/jmx/common.properties)。【不支持动态配置生效】
+
 - 自定义的监控属性（只生效于特定的插件）
    - 每个插件自定义的属于自身的监控属性。【支持动态配置生效】
+
+- （19.7版本后）若应用有使用`kafka`，则会包括以下监控指标
+
+   -  | 消费者                       | 说明                                     |
+      | ---------------------------- | :--------------------------------------- |
+      | `kafka-record-consumed-rate` | *每秒消费数率*                           |
+      | `kafka-record-lag-max`       | *时间窗口中任何分区的记录数量的最大延迟* |
+      |                              |                                          |
+      | **生产者**                   | **说明**                                 |
+      | `kafka-record-send-rate`     | *每秒发送速率*                           |
+      | `kafka-record-size-max`      | *最大消息大小*                           |
+      | ` kafka-requests-in-flight`  | *等待回复的请求数量*                     |
 
 
 ## Java应用的停机处理说明

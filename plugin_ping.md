@@ -36,4 +36,4 @@
 
 - `availability`：可用性
 - `pingAvgTime`：平均延时
-- `pingSuccessRatio`：`ping`的成功比率（如`ping`了`5`次，只有`4`次成功，则该值为`0.8`）
+- `pingSuccessRatio`：`ping`的成功比率（一次探测ping 5次）（如`ping`了`5`次，只有`4`次成功，则该值为`0.8`）
